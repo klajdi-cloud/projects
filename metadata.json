@@ -1,0 +1,5 @@
+{
+  "name": " AI Photo Editor with Voice Instructions",
+  "description": "An application that allows users to edit images using text prompts powered by Gemini. It also provides helpful voice instructions using Gemini's text-to-speech capabilities.",
+  "requestFramePermissions": []
+}
